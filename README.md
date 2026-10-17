@@ -25,22 +25,6 @@ Screenshots
 - Add polished screenshots or short GIFs here to show the landing, interactive exhibits, and mobile views.
 
 ---
-
-Table of contents
-- [Demo](#demo)
-- [Features](#features)
-- [Getting started](#getting-started)
-- [Environment variables](#environment-variables)
-- [Architecture & how it works](#architecture--how-it-works)
-- [Accessibility](#accessibility)
-- [Performance](#performance)
-- [Security & LLM safety](#security--llm-safety)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
-
----
-
 Features
 - Thoughtful interactive scenes and transitions driven by small, focused state machines.
 - Server-mediated LLM calls: user prompts are proxied through Netlify functions to keep secrets off the client.
