@@ -6,14 +6,6 @@ A high-performance interactive portfolio — an evocative showcase of craft, mot
 
 ---
 
-Badges
-- Build: ![build-status](https://img.shields.io/badge/build-pending-lightgrey)
-- Performance: ![perf](https://img.shields.io/badge/performance-A+-green)
-- Accessibility: ![a11y](https://img.shields.io/badge/accessibility-A+-green)
-(Replace with real badges from your CI/perf tools.)
-
-Demo
-- Live: https://your-live-site.netlify.app (replace with your real URL)
 
 Highlights
 - High-performance interactive portfolio with buttery motion and minimal paint.
